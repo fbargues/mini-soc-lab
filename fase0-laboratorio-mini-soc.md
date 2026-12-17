@@ -1,9 +1,9 @@
 # Mini-SOC de laboratorio: Fase 0, laboratorio base
 
-**Proyecto:** Mini-SOC de laboratorio: del evento en crudo a la detección correlada
-**Asignatura:** Monitorización de Eventos de Seguridad
-**Fase:** 0, laboratorio base
-**Periodo:** 16 al 17 de diciembre de 2026
+**Proyecto:** Mini-SOC de laboratorio: del evento en crudo a la detección correlada  
+**Asignatura:** Monitorización de Eventos de Seguridad  
+**Fase:** 0, laboratorio base  
+**Periodo:** 16 al 17 de diciembre de 2026  
 **Estado:** completada (pendiente de revisión un desfase de reloj en Windows, ver sección 8)
 
 ---
